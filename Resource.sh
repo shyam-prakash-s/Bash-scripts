@@ -1,21 +1,21 @@
 #!/bin/bash
 
-echo "memory details"
+echo "Memory details"
 free -mh
-echo
-echo "disk usage details"
+echo "----------------------"
+echo "Disk usage details"
 df -h
-echo
-echo "number of cores"
+echo "----------------------"
+echo "Number of cores"
 nproc
-echo
-echo "hostname"
+echo "----------------------"
+echo "Hostname"
 hostname
-echo
-echo "public IP"
+echo "----------------------"
+echo "Public IP"
 hostname -I
-echo
-echo "date & time"
+echo "----------------------"
+echo "Date & Time"
 date
-echo 'uptime'
+echo 'Uptime'
 uptime
