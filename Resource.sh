@@ -17,5 +17,6 @@ hostname -I
 echo "----------------------"
 echo "Date & Time"
 date
+echo "----------------------"
 echo 'Uptime'
 uptime
